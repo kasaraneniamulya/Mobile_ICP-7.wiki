@@ -7,4 +7,5 @@ https://github.com/kasaraneniamulya/Mobile_ICP-7/blob/master/source/ICP-7/MyAppl
 ![](https://github.com/kasaraneniamulya/Mobile_ICP-7/blob/master/destination/Screenshot%20(97).png)
 
 Step-2
+Wrote some code to use different colors for numbers, alphabets and for headings
 
