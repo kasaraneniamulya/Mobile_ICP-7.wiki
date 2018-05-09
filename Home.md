@@ -10,3 +10,5 @@ Step-2
 Wrote some code to use different colors for numbers, alphabets and for headings
 ![](https://github.com/kasaraneniamulya/Mobile_ICP-7/blob/master/destination/Screenshot%20(98).png)
 
+Step-3
+Wrote some code to set specific date as important 
